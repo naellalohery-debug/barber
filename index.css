@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@theme { --font-display:"Bodoni Moda",Georgia,serif; --font-sans:Manrope,system-ui,sans-serif; --color-ink:#121212; --color-card:#1d1c1b; --color-sand:#d6c3a1; }
+body{background:var(--color-ink);color:#f5f3ef;font-family:var(--font-sans);color-scheme:dark}
+@layer components{
+ .btn{@apply rounded-md bg-sand text-ink font-semibold px-5 py-3 text-center transition active:scale-95 disabled:opacity-40}
+ .ghost{@apply rounded-md border border-white/20 px-4 py-2.5 text-center}
+ .field{@apply w-full min-w-0 rounded-md bg-card border border-white/15 p-3 text-base}
+ h2{@apply font-display text-3xl mt-14 mb-4}
+}
